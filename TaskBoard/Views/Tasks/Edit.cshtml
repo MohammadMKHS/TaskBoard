@@ -1,0 +1,19 @@
+﻿@model TaskBoard.Models.Project
+
+<h1>Edit Project</h1>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+    <div>
+        <label asp-for="Name"></label>
+        <input asp-for="Name" />
+        <span asp-validation-for="Name" style="color:red"></span>
+    </div>
+    <div>
+        <label asp-for="Description"></label>
+        <input asp-for="Description" />
+    </div>
+    <button type="submit">Save Changes</button>
+</form>
+
+<a asp-action="Index">← Cancel</a>
